@@ -1,0 +1,31 @@
+# GDTC-EXECUTION-05 — Master evidence register and checkpoint preparation
+Version 1.0 | Prepared 8 December 2026 | Scheduled internal review 15 December 2026 | NOT a Dec15 verification.
+Sources reopened: [strategic baseline](STRATEGIC_READINESS_CHECKPOINT_2026-12.md), [participation audit](NGO_PARTICIPATION_RECONCILIATION_2026-12-08.md), [deployment reconciliation](EMAIL_GUARDIAN_DEPLOYMENT_RECONCILIATION_2026-12.md), [institutional plan](INSTITUTIONAL_RESEARCH_ACTIVATION_PLAN_2026-12.md). This addendum updates E08/E11 and P05/P08/P09; historical records preserved.
+## Evidence register
+Class V = recorded direct verification, M = maintainer report, D = draft/design, U = unverified. V refers to recorded prior checks, not fresh execution today.
+| ID | Class | Evidence and limitation | Reference |
+|---|---|---|---|
+| E01 | V | Public synthetic bilingual ADTC v0.1 pinned 2ae2438d25fb57bc033db355b153609a4080ff95; educational not operational | [baseline](STRATEGIC_READINESS_CHECKPOINT_2026-12.md) |
+| E02 | V | Five Git blobs matched; three demo representations parity; not whole tree or live deployment | [local results](TECHNICAL_REPRODUCTION_LOCAL_RESULTS_2026-12.md) |
+| E03 | V/M | Six local tests, Python static checks and PHP lint passed; CI 48072921368; nine workstation checklist items maintainer-reported; network trace, JSON contents, browser version, accessibility, clean-machine review pending | [workstation](TECHNICAL_REPRODUCTION_WORKSTATION_REHEARSAL_2026-12.md) |
+| E04 | V | Three archive hashes, 15 synthetic engine assertions; no detection accuracy or deployed equivalence | [active source](EMAIL_GUARDIAN_ACTIVE_SOURCE_VALIDATION.md) |
+| E05 | V/U | Two declared manifest scopes; actual Cloud/Marketplace scope reconciliation pending | [deployment](EMAIL_GUARDIAN_DEPLOYMENT_RECONCILIATION_2026-12.md) |
+| E06 | M/U | Marketplace submitted per maintainer; approval unverified | deployment above |
+| E07 | M | Private desktop internal QA; no distribution readiness | baseline |
+| E08 | V | Dec8 aggregate audit 10 approved incl 1 internal, 9 external, 2 external feedback, 7 outstanding, 22.22%; 4 country and 4 organisation labels provisional; fourth feedback metadata account excluded from approved cohort pending clarification | [audit](NGO_PARTICIPATION_RECONCILIATION_2026-12-08.md) |
+| E09 | V (recorded) | AFRALO article submitted Dec2 acknowledged Dec4; publication/endorsement not established | baseline |
+| E10 | D | Bilingual research protocol and privacy framework; 0/12 activation gates verified | [activation](INSTITUTIONAL_RESEARCH_ACTIVATION_PLAN_2026-12.md) |
+| E11 | D/M | 15 independent review controls defined, none independently verified; maintainer reports reviewer call posted in four WhatsApp groups, 1323 cumulative memberships not unique reach or candidates; appointment unverified | deployment above |
+| E12 | D | Proposed seven-seat council, illustrative three-year USD63360 cost; 0/10 institutional gates verified; no secured funding established | activation and baseline |
+| E13 | V/U | Recorded published Mozilla criteria mapping; personal eligibility and obligations open; no fresh official check | [criteria](MOZILLA_OFFICIAL_CRITERIA_COMPLIANCE_2027_2028.md) |
+| E14 | D | Seven comparator references, 24 proposed core acceptance criteria, none executed; no benchmark or novelty proof | [specifications](COMPARATIVE_RESEARCH_CORE_MODULE_SPECIFICATIONS_2027_2028.md) |
+## Corrective register
+P01 applicant: confirm personal eligibility, attendance and official requirements privately; P02 maintainer/reviewer: independent reproduction/network/export/accessibility; P03 technical/research lead: community requirements, licence review, implementation and acceptance tests; P04 controller/ethics reviewer: all applicable G01–G12 before recruitment; P05 maintainer: record actual reviewer responses privately, independence and scope, review/remediation/retest; P06 maintainer: D01–D07 redacted immutable deployment and scope evidence; P07 governing authority: host/controller due diligence, charter, roles, budget and funding evidence; P08 coordinator: Dec8 refresh done, labels and unmatched metadata unresolved, refresh Dec15; P09 maintainer: actual dated checkpoint, claim/link checks and signoff pending. Owners are proposed roles, not appointments.
+## Decision boundaries
+GO internal documentation, fictional demonstration and preparatory review. HOLD formal participant research, affected releases, new institutional/financial commitments and external submissions until separate applicable approvals. Existing educational pilot distinct from research. No deadline waiver.
+## Mozilla and WSIS
+Recorded LOI acknowledged Oct31; Track II individual; Dec17 LOI deadline, expected Feb16 invitation, Mar12 invited application, Apr30 final, Jun1 start per prior criteria record; reconfirm official dates/timezones. Applicant personally authors substantive responses and discloses AI assistance accurately. No award or unsolicited amendment. Preserve submitted quarterly milestones and three core modules; Email Guardian complementary. WSIS C4 provisional, C5 alternative; Mar5 internal/Mar12 official reported planning dates require ITU reconfirmation; separate WSIS dossier not reopened. Targets 25 volunteers,20 evaluations,10 countries,5 NGOs,3 cases,5 endorsements; only 9 external approved and 4 provisional country labels measured against targets. No impact or institutional endorsement established.
+## Dec15 review worksheet (blank until actual review)
+For each P01–P09 record review date/time, owner, evidence link/version, status PASS/PARTIAL/NOT TESTED/FAIL or N/A with rationale, change since Dec8, residual risk, next action and due date. Do not mark unavailable evidence as pass. Verify official requirements, links, aggregate counts, reviewer responses, deployment evidence, host/controller decisions, research safeguards and WSIS dossier. Maintainer signoff: pending; actual review date: pending; decision: pending. Keep private evidence outside public GitHub.
+## Completion
+Preparation completed Dec8; actual Dec15 checkpoint pending. No fresh tests, live audit, official-source refresh, reviewer contact, appointments, research activation, spending, production changes, external submission or main merge in this deliverable.
