@@ -16,7 +16,12 @@ How can local-first, open-source digital trust learning tools help resource-cons
 
 ## Proposed phases
 
-2027 first half: baseline evaluation, accessibility and threat-model review, NGO co-design. Second half: iterate on evidence, seek independent review and publish reproducible findings. 2028: assess adoption barriers and sustainability, refine governance and consider a reviewed release if safety gates are met.
+Preparatory work before June 2027 is separate from the proposed 12-month fellowship. The proposed fellowship milestones, subject to selection, resources and review, are:
+
+- June–August 2027: community interviews, threat model, privacy safeguards, prototype assessment, initial independent security review and governance design.
+- September–November 2027: local-first alpha, AI/email permission register, email-domain security baseline, automated testing and documentation.
+- December 2027–February 2028: consent-based usability pilots, independent alpha review, corrections and evaluation.
+- March–May 2028: optional change-history module, multilingual guidance, a reviewed open-source v1 release if safety gates are met, and sustainability plan.
 
 Internal planning targets (not achieved outcomes): 25 external volunteers, 20 evaluations, 10 countries, five NGOs, three case studies and five endorsements. These are recruitment and evidence targets, not statistical guarantees or fellowship deliverables.
 
