@@ -1,0 +1,42 @@
+# GDTC-VALIDATION-06 — Consolidated strategic readiness and evidence checkpoint
+Version 1.0 | Evidence cut-off 8 December 2026 | Prepared for internal 15 December checkpoint, not a future-dated verification or external submission.
+## Executive decision
+GO for internal briefing, fictional demonstration and preparatory documentation. HOLD formal participant research, affected software releases, institutional commitments and external submissions pending separate gates. Six validation deliverables prepared; not six completed operational validations. No fellowship award, independent certification, verified NGO impact or secured funding established.
+## Evidence ledger and precedence
+This addendum supersedes outdated gaps in [GITHUB-09](MOZILLA_FELLOWSHIP_EVIDENCE_DOSSIER_2027_2028.md) without rewriting historical records. Ten exact source documents reopened for this review; no new tests or external verification.
+E01 public ADTC v0.1 synthetic bilingual source pinned 2ae2438d25fb57bc033db355b153609a4080ff95; not operational security assessment.
+E02 five Git blob hashes matched in recorded local reproduction; standalone/Pages/embedded parity; not full tree or live deployment verification.
+E03 recorded CI run 48072921368 and fresh local six behavioural tests, Python parity/password-gate static checks, PHP lint exit 0. Workstation nine checklist items maintainer-confirmed offline; browser version, JSON contents, network trace and zero-observation browser scenario unverified. Automated environment browser navigation blocked by administrator; no bypass. Independent review pending.
+E04 Email Guardian v0.3 archive three SHA256 hashes and 15 synthetic engine assertions recorded; not detection accuracy, Gmail integration or exact deployment equivalence.
+E05 two declared manifest scopes gmail.addons.execute and gmail.addons.current.message.action; Cloud/Marketplace scopes including identity pending. Google-hosted, not local-first; reported authentication headers not DNS verification.
+E06 Marketplace submission maintainer-reported, approval unverified; no status check this review.
+E07 private desktop internal QA maintainer-reported; no public distribution or version-matched independent review.
+E08 Dec7 progress report 9 approved external accounts, 2 feedback submissions, 22.2%; no new audit, country count unresolved; formal evaluations, unique NGOs, cases and endorsements not established. No retrospective research conversion.
+E09 AFRALO newsletter submitted Dec2 acknowledged Dec4 per progress report; not publication or endorsement.
+E10 bilingual research protocol and privacy framework drafted; 12 activation gates, 0 verified; controller, lawful basis, jurisdiction, DPIA/ethics and secure storage pending.
+E11 independent review charter and 15 controls defined, 0 independently verified; reviewer not appointed or contacted.
+E12 governance draft seven-seat council, transition and three-year illustrative budget USD14300/21010/28050 total 63360; 10 institutional gates, 0 verified. No legal host, adopted charter or funding confirmed.
+E13 published Mozilla criteria mapping recorded in VALIDATION-01; no fresh official-site check here. Personal eligibility, complete general guidelines, attendance ambiguity and capacity outstanding.
+E14 seven comparator references and 24 proposed module acceptance criteria (0 executed); no benchmark, implementation or licence compatibility audit; distinctive contribution hypothesis only.
+## Corrective register (retain IDs)
+P01 published criteria mapping prepared; applicant eligibility and programme obligations open; applicant privately confirm by internal Dec15 or before external action.
+P02 functional reproduction milestone accepted on recorded tests and maintainer attestation; independent network observation, JSON contents, accessibility and clean-machine review open; technical maintainer/reviewer before release.
+P03 initial desk comparison and three-module specification prepared; community requirements, benchmark, licence review and implementation open; research/technical lead proposed Q1/Q2.
+P04 privacy framework prepared; all 12 gates pending; actual controller and independent ethics reviewer before recruitment.
+P05 review plan prepared; independent reviewer appointment, scoped execution, remediation/retest pending; maintainer to propose shortlist by Dec15, no outreach without approval.
+P06 exact Google deployment, OAuth/Marketplace scope and runtime reconciliation pending; maintainer collect redacted immutable version evidence and review status before affected release.
+P07 governance/cost proposal prepared; legal host, consultation, actual costs, funding and 10 gates pending; proposed institutional/finance leads.
+P08 aggregate participation reconciliation open; authorised read-only aggregate refresh by Dec15, no individual data in repository.
+P09 consolidated snapshot prepared Dec8; actual Dec15 refresh, claim/link checks and maintainer signoff pending.
+Roles are proposed, not appointments. No deadline overrides safety.
+## Mozilla alignment
+Track II individual Independent Fellow; submitted LOI acknowledged Oct31 per alignment record. Six dimensions: early opportunity (comparators documented, unmet need unproven); beneficiaries (defined, consented needs evidence pending); delivery (synthetic prototype reproduced, three operational modules not built); power (local control and community charter proposed); cohort and leadership (applicant personally substantiates). LOI deadline Dec17; expected invitation Feb16, invited full application Mar12, final Apr30, start Jun1 2027 per recorded criteria; reconfirm official portal/timezone. Dec15 internal only. No unsolicited amendment. Applicant personally authors substantive answers and accurately discloses AI assistance under recorded policy. No selection probability.
+Preserve Q1 Jun–Aug 2027 interviews/threat model/privacy/initial review/governance; Q2 Sep–Nov A permission register and B email-domain baseline alpha; Q3 Dec–Feb 2028 consented usability/review/corrections; Q4 Mar–May C optional local change records, guidance, conditional reviewed v1 and sustainability. Email Guardian complementary, not replacement. Preparatory work separate from fellowship.
+## WSIS bridge
+Reuse only appropriately consented anonymous evidence. C4 capacity building provisional fit; C5 security alternative; do not claim category eligibility or current portal requirements verified here. Prior working planning dates Mar5 internal and Mar12 2027 official reported, reconfirm against ITU before submission. Separate WSIS dossier remains authoritative for form requirements; not reopened in this review. Need actual beneficiary evidence, impact methodology, resource evidence, sustainability and verified institutional support. Targets 25 volunteers, 20 evaluations, 10 countries, 5 NGOs, 3 cases, 5 endorsements are aspirations, not achieved. No new submission.
+## Dec15 checkpoint agenda
+1 refresh official requirements and private applicant eligibility; 2 confirm evidence links and exact versions; 3 record browser limitations and independent reviewer scope; 4 collect redacted Google deployment evidence; 5 reconcile dated aggregate participation; 6 review controller/ethics and governance decisions; 7 verify WSIS requirements and dossier separately; 8 record maintainer decision, date, unresolved items and next owners. If unavailable retain dated baseline, mark not verified; never backdate. No raw personal data or secrets in public records.
+## Authoritative index
+[Criteria](MOZILLA_OFFICIAL_CRITERIA_COMPLIANCE_2027_2028.md); [local reproduction](TECHNICAL_REPRODUCTION_LOCAL_RESULTS_2026-12.md); [workstation](TECHNICAL_REPRODUCTION_WORKSTATION_REHEARSAL_2026-12.md); [specifications](COMPARATIVE_RESEARCH_CORE_MODULE_SPECIFICATIONS_2027_2028.md); [privacy](RESEARCH_PRIVACY_ETHICS_READINESS_2026-12.md); [governance](GOVERNANCE_COMMUNITY_SUSTAINABILITY_2027_2030.md); [independent review](INDEPENDENT_TECHNICAL_SECURITY_REVIEW_PACKAGE.md); [Email Guardian](EMAIL_GUARDIAN_ACTIVE_SOURCE_VALIDATION.md); [progress](PROGRESS_2026-12.md); [prior dossier](MOZILLA_FELLOWSHIP_EVIDENCE_DOSSIER_2027_2028.md).
+## Final disposition
+Documentation cycle complete as of Dec8, checkpoint verification pending Dec15. No new tests, participant audit, official-source refresh, external contact, research activation, spending, production changes, software release or main merge. Proposed priorities and owners require confirmation. Public documentation branch only.
