@@ -1,0 +1,7 @@
+# GDTC-VALIDATION-02 — Workstation rehearsal addendum
+8 December 2026 | Maintainer-reported functional evidence, not independent audit.
+
+Dave Kissoondoyal confirmed all nine checklist items in the conversation following the pinned archive reproduction procedure (commit 2ae2438d25fb57bc033db355b153609a4080ff95): archive extracted; Internet disconnected; demo/index.html opened in normal browser; default six observations; French six; SPF Missing seven; reset English six; JSON file created; Internet restored. All nine reported complete. Exact workstation/browser version, local file hashes, screenshots, JSON contents and network trace not supplied. No independent observation. Offline functional operation is supported by this report; absence of attempted network requests is not established. Zero-observation browser scenario not included in submitted checklist.
+
+## Disposition
+Functional workstation rehearsal completed on maintainer attestation, superseding the outstanding functional rehearsal in [local results](TECHNICAL_REPRODUCTION_LOCAL_RESULTS_2026-12.md). Earlier automated results remain as documented, not rerun here. P02 functional reproduction/rehearsal milestone accepted with limitations; network inspection, browser JSON content verification, accessibility, independent clean-machine/security review remain open. Do not claim independent validation or production readiness. Proceed to P03 comparative research and core module specifications. No production changes, release, external correspondence, spending or main merge.
