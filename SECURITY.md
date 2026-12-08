@@ -6,10 +6,10 @@ GDTC/ADTC v0.1 is a **synthetic-data demonstration**, not an independently audit
 
 The statement above that no live scans are implemented applies **only to public v0.1 source/demo**, not to the separately deployed invitation-controlled IGF Mauritius GDTC development pilot. That newer pilot includes a local desktop companion capable of an expressly authorised, fixed-port Nmap scan of the participant's own localhost. Its current private Windows/Mac builds and full version-matched source are **not released through this repository**.
 
-The maintainer has reported internal functional success on Windows and Mac and verified Apple code-signing/notarization on the Mac test app. This is **not an independent security audit, certification or guarantee**. Windows remains an unsigned internal QA executable. The site should not open general download access or registration based on functional QA alone.
+The maintainer has reported internal functional success on Windows and Mac and verified Apple code-signing/notarization on the Mac test app. This is **not an independent security audit, certification or guarantee**. Windows remains an unsigned internal QA executable. General download access must not be opened based on functional QA alone. Individual registration requests are accepted for browser-only fictional-data evaluation; email verification within 48 hours, manual administrator approval and separate password setup precede access. Desktop QA requires separate authorisation.
 
 Pilot safety expectations:
-- No third-party, public-IP, organisational or production scanning in the initial external evaluation; limit to one's own `127.0.0.1`.
+- External volunteer evaluation is browser-only with fictional data; no active scanning. Separately authorised internal QA is limited to the approved localhost scope; no third-party, public-IP, organisational or production scanning.
 - Active scanning requires informed browser consent, pairing and separate native confirmation for every scan.
 - Never advise testers to disable operating-system security protections to run unsigned applications.
 - Keep private credentials, pairing codes, raw Nmap XML, personal IP addresses, volunteer contact information and unredacted reports out of public issues/commits.
