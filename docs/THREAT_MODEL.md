@@ -43,6 +43,10 @@ The v0.1 model above covers the **public synthetic demo only**. A separate invit
 
 **Release gates:** Independent review; clean-machine/denial-path tests; full companion and portal source/build publication; platform-specific signing/distribution controls; privacy and accessibility review; explicit informed volunteer consent. No full production approval is claimed.
 
+## December 2026 access clarification
+
+The separate volunteer portal accepts individual requests with 48-hour email verification, manual administrator approval and separate password setup. This workflow is reported by the maintainer, not independently audited. External volunteers use fictional data in the browser only. Desktop QA is separately authorised. Review token expiry/replay, approval bypass, account recovery, rate limits, session isolation, feedback retention and access revocation before broader use.
+
 ## Validation needed before non-synthetic use
 
 1. Independent code and web-platform security review.
