@@ -5,7 +5,8 @@
 - [x] Standalone bilingual, synthetic-data assessment demonstration.
 - [x] Password-gated WordPress pilot activated for IGF Mauritius and functionally checked by organiser (reported).
 - [x] Public-release source structure and baseline automated checks prepared.
-- [ ] Publish a public, reviewed repository and a public synthetic-only GitHub Pages demo.
+- [x] Publish the public source repository.
+- [ ] Verify public synthetic-only GitHub Pages deployment and independent review.
 - [ ] Obtain independent security feedback and initial written user-study consent.
 - [ ] Collect signed/explicit authorisations and actual pilot feedback where offered.
 
@@ -23,6 +24,15 @@
 - [ ] Validate accessibility, independent security review and external desktop pilot consent before granting broader desktop access.
 
 These tasks are **staged pilot preparation**, not a claim that GDTC has completed its research program, passed a security audit, or been adopted by partner NGOs.
+
+## Checkpoint: December 7, 2026
+
+- [x] Public source repository available; public Pages deployment still requires verification.
+- [x] Maintainer campaign review reports nine approved external volunteers and two external feedback submissions.
+- [ ] Reconcile country representation and verify access issues.
+- [ ] Obtain structured NGO evaluations, independent security and accessibility review, and documented resource commitments.
+
+See [December progress](PROGRESS_2026-12.md) and [proposed research agenda](RESEARCH_AGENDA_2027_2028.md). Public source remains v0.1.0.
 
 ## ADTC and GDTC programme roles
 
