@@ -16,6 +16,12 @@ The initiative originates in Mauritius. Its first working demonstration is the *
 
 Read the [ADTC Africa pilot charter and participation guide](docs/ADTC_AFRICA_PILOT.md). This distinction preserves the original ADTC identity of the v0.1 synthetic demonstration while keeping a single shared repository.
 
+## December 2026 community pilot checkpoint
+
+The 7 December maintainer campaign review reported nine approved external volunteers and two external feedback submissions, excluding internal feedback. These are early engagement indicators, not proof of NGO adoption or security impact. Individual registration requires email verification within 48 hours, manual approval and separate password setup. Browser-only fictional-data testing is sufficient; desktop QA remains separately authorised.
+
+See the [December progress report](docs/PROGRESS_2026-12.md) and [proposed 2027–2028 research agenda](docs/RESEARCH_AGENDA_2027_2028.md). The objective is to serve beneficiary NGOs without licensing or subscription fees, subject to sustainable resources.
+
 ## November 2026 internal pilot checkpoint
 
 **Public source release remains v0.1.0 (synthetic-only).** Separately, an invitation-controlled IGF Mauritius GDTC pilot has developed an optional browser-side Nmap XML evidence reader and local Windows/macOS desktop companions. These **private internal QA builds are not the same as the source published in this repository**, and must not be represented as a publicly released open-source v0.4.3 package until version-matched source and build instructions are published.
