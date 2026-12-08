@@ -23,7 +23,7 @@ The initial experiment is coordinated through IGF Mauritius. Its public source f
 - Public code, general roadmap and limitations: https://github.com/dkissoondoyal/global-digital-trust-commons
 - November 2026 internal acceptance summary: [Read the checkpoint](INTERNAL_ACCEPTANCE_2026-11-10.md)
 
-Registration **requests** may be submitted, but no participant has access until their email is verified and an administrator individually approves the account. Desktop download and active scanning require additional separate authorisation.
+Registration **requests** may be submitted, but no participant has access until their email is verified within 48 hours, an administrator individually approves the account, and the participant completes password setup through a separate email. Desktop download and active scanning require additional separate authorisation.
 
 Volunteers may test the browser demonstration at their own convenience after approval, without scheduling meetings. They should use fictional data only, avoid sharing organisational secrets or IP details, and report problems privately.
 
@@ -51,3 +51,5 @@ Volunteers may test the browser demonstration at their own convenience after app
 - Use anonymised, consented insights to update the shared GDTC roadmap; seek genuine regional partnership rather than assuming it.
 
 *ADTC and GDTC originate in Mauritius. They are independently developed initiatives; no affiliation with ICANN, AFRALO, Mozilla or any other external body implies sponsorship or endorsement.*
+
+See the [December progress report](PROGRESS_2026-12.md) for aggregate participation and the [research agenda](RESEARCH_AGENDA_2027_2028.md) for proposed evaluation methods.
