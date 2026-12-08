@@ -1,0 +1,2 @@
+# CORE-02 workstation verification
+9 December 2026. Maintainer reported all 12 checklist items completed: extract, disconnect, browser launch, three mechanisms, missing SPF, DKIM not checked, DMARC timeout unknown, duplicate SPF invalid, invalid DMARC, French, baseline, reconnect. Functional evidence only; no network trace, hashes, browser version or independent review. Research HOLD.
