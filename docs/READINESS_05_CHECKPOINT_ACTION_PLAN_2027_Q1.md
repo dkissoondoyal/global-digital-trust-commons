@@ -1,0 +1,24 @@
+# READINESS-05 — Strategic checkpoint and January–March 2027 action plan
+Prepared 9 December 2026; actual checkpoint 15 December pending. Sources reopened: [R01](READINESS_01_MASTER_EVIDENCE_REGISTER_2026-12.md), [R02](READINESS_02_MOZILLA_DOSSIER_UPDATE_2026-12.md), [R03](READINESS_03_WSIS_EVIDENCE_RECONCILIATION_2026-12.md), [R04](READINESS_04_REVIEWER_ONBOARDING_EN_FR.md), [previous checkpoint](MASTER_EVIDENCE_REGISTER_CHECKPOINT_2026-12-15.md). All five readiness preparation deliverables now documented; not overall readiness.
+## Baseline
+15 development archives historically verified Dec9; rc1 88/88 recorded tests; 19 workstation items pending; P 0/6 independent, Q 0/24, broader charter 0/15 includes P; do not sum overlapping controls. Research 0/12, governance 0/10. Dec8 9 external approved, 2 feedback, 7 outstanding, four provisional country labels. Formal evaluations, NGOs, cases, endorsements unverified. One prospective reviewer contacted for P only. Google submission maintainer-reported; D01–D07 pending. AFRALO acknowledgment not publication. Mozilla LOI acknowledged, no award; applicant self-reported completion of eight private eligibility checklist items, not independent verification; official criteria and obligations still require confirmation. WSIS dossier v1.0 preserved with v1.1 addendum; C4 provisional, ten final gates open.
+## Dec15 worksheet (actual results blank)
+| Priority | Evidence required | Proposed responsible role | Status on Dec15 |
+|---|---|---|---|
+| P01 | Official criteria/dates and private eligibility confirmation | Applicant | Pending |
+| P02 | rc1 workstation results, runtime evidence | Maintainer/reviewer | Pending |
+| P03 | Community needs, licence, operational scope | Technical lead | Pending |
+| P04 | Controller, ethics, G01–G12 evidence | Host/privacy/ethics leads | Pending |
+| P05 | Reviewer response, independence, scope | Maintainer/reviewer | Pending |
+| P06 | D01–D07 immutable deployment/scope evidence | Maintainer | Pending |
+| P07 | Host authority, governance and resources | Governing body | Pending |
+| P08 | Fresh aggregate audit, label reconciliation | Coordinator | Pending |
+| P09 | Evidence links, decisions and signoff | Maintainer | Pending |
+For each record actual date, evidence/version, PASS/PARTIAL/FAIL/NOT TESTED/N/A with rationale, change, residual risk, owner and due date. Roles proposed, not appointments. Actual review date/signature/decision blank.
+## Conditional action plan
+Dec10–15: obtain workstation report, refresh aggregate on Dec15, verify official requirements and reviewer response, review consultation opportunity, record checkpoint. Dec16–31: agree P reviewer scope and secure channel if willing, host/controller due diligence, licence inventory; no Q transfer without approval.
+January 2027: target Jan15 agreed independent P scope and initial reproduction if reviewer available; Jan31 initial report or documented blocker, remediation register, host/ethics decisions and D01–D07 reconciliation as evidence permits. Q review only after separate approval. Continue existing fictional educational pilot; formal evaluations only after applicable gates.
+February: target Feb20 independently retest resolved findings, document verified participation and consented outcomes if authorised; targets 25 external volunteers, 20 formal evaluations, 10 verified countries, 5 NGOs, 3 cases, 5 letters are aspirations not quotas or achievements. Feb16 expected Mozilla invitation; if invited applicant authors responses with accurate AI disclosure. Feb21–28 WSIS narrative/annex and form reconciliation. If not invited continue GDTC independently without claiming funding.
+March: Mar1–5 WSIS internal eligibility/claim/annex/resource/authority review; submit only with separate approval and verified eligibility. Mar12 reported WSIS and invited Mozilla deadlines; reconfirm both dates/timezones and requirements. Archive exact submissions/receipts only if actually submitted. Mar31 review residual risks and next quarter plan. If evidence insufficient, defer rather than overstate impact.
+## Decisions
+GO internal documentation, synthetic rehearsal, existing authorised educational pilot. HOLD formal research/real data until applicable gates, release until independent findings and separate approval, production changes, new outreach/financial commitments and external submission until authorised. No deadline waiver. No new tests, live audit, official-site refresh, contact, automation change, funding, production change or main merge today. Next actual Dec15 checkpoint; do not create another preparation cycle merely to count deliverables.
