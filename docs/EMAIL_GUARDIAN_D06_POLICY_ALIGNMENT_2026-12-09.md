@@ -1,0 +1,12 @@
+# D06 — Privacy, terms and support alignment
+9 December 2026. Read-only WPVibe rendered main content retrieved from https://igf-mu.org/gdtc-email-guardian/ and corresponding -privacy/, -terms/, -support/ pages. Compared against reopened ACTIVE_SOURCE_VALIDATION, DEPLOYMENT_RECONCILIATION and bilingual user guide; immutable comparison is recorded project evidence, not freshly executed here. General docs/PRIVACY.md concerns v0.1 toolkit, not Gmail policy.
+
+Findings (proposed priorities, not formal legal or Google compliance determinations):
+- F01 high: privacy page explicitly draft/not effective. Obtain operator approval and effective policy before distribution; assess review implications.
+- F02 high: disclose From, Reply-To, Subject, Authentication-Results and plain body, two functional scopes and default identity scopes; distinguish configured scopes from actual use. Establish support correspondence handling, retention, controller identity, lawful basis and rights procedures. No blanket Google retention/logging assurances.
+- F03 medium: privacy page still says deployed equivalence unverified; update narrowly to reflect maintainer-retrieved Version 1 byte match and provenance limits.
+- F04 medium: six support mailto links have different destination from displayed institutional address. Confirm intended address and delivery before correction; omit personal destination from public report.
+- F05 medium: terms remain provisional; operator, law and liability need approval; preserve mandatory rights.
+- F06 medium: invited-account wording needs reconciliation with public Marketplace configuration and reviewer access; no claim of public availability or tested reviewer access.
+
+Aligned: contextual access, Google-hosted rule-based processing, no explicit external AI or GDTC transmission, no explicit permanent message storage or mutation in reviewed code, limited findings, reported authentication caveats, bilingual guidance and revocation link. French/English broadly aligned, not independent linguistic certification. All four pages have cross-navigation. No email delivery test, Google policy refresh, fresh runtime/source test, legal opinion or independent compliance certification. D06 PARTIAL; P06 open. Prepare bilingual revisions for explicit approval; do not publish, change OAuth, redeploy or contact Google without authorization. D07 remains pending.
