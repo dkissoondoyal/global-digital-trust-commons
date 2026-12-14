@@ -22,6 +22,14 @@ The 7 December maintainer campaign review reported nine approved external volunt
 
 See the [December progress report](docs/PROGRESS_2026-12.md) and [proposed 2027–2028 research agenda](docs/RESEARCH_AGENDA_2027_2028.md). The objective is to serve beneficiary NGOs without licensing or subscription fees, subject to sustainable resources.
 
+## December 2026 Email Guardian development checkpoint
+
+The separate GDTC Email Guardian development candidate (v0.4.0 DEV.7) has documented maintainer-led mobile regression checks in Gmail on iPhone and Android, including English/French comparisons and preliminary header/subject alerts alongside user-initiated full analysis.
+
+The 13 December screenshot review illustrates why preliminary checks complement rather than replace full analysis: a fictional urgent payment request appearing only in the message body was flagged by full analysis but not by the preliminary checks. The findings are indicators for human review, not proof of fraud or sender identity.
+
+See the [mobile regression evidence and follow-up checks](docs/EMAIL_GUARDIAN_DEV7_MOBILE_REGRESSION.md). Further accessibility testing, conflicting authentication evidence checks, independent security and privacy review, and applicable platform approval remain important validation steps. This development candidate is not the public v0.1.0 source release and no production readiness or independent validation is claimed.
+
 ## November 2026 internal pilot checkpoint
 
 **Public source release remains v0.1.0 (synthetic-only).** Separately, an invitation-controlled IGF Mauritius GDTC pilot has developed an optional browser-side Nmap XML evidence reader and local Windows/macOS desktop companions. These **private internal QA builds are not the same as the source published in this repository**, and must not be represented as a publicly released open-source v0.4.3 package until version-matched source and build instructions are published.
