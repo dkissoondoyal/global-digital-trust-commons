@@ -8,6 +8,12 @@ The initiative originates in Mauritius. Its first working demonstration is the *
 
 > **Not a security audit or a security product.** This demonstration does not scan domains, inspect mailboxes, connect to accounts, verify settings, or establish compliance. It generates observations entirely from fictional answers entered by a user. **Do not enter real credentials, sensitive configurations, client information, or personal data.**
 
+[Guide en français](README.fr.md)
+
+## December 2026 ADTC v0.1.1 development checkpoint
+
+The development candidate incorporates nine of ten independent-feedback remediation items. [CI run 145](https://github.com/dkissoondoyal/global-digital-trust-commons/actions/runs/51450339817) recorded eight behavioural tests passed, zero failed, source parity and password-gate checks passed, and PHP syntax passed. Comprehensive browser and accessibility acceptance is deferred; public demonstration URL verification remains outstanding. See the [qualification record](docs/ADTC_V011_QUALIFICATION.md). This is not a production release, security certification or institutional endorsement. The public release remains v0.1.0.
+
 ## How ADTC and GDTC relate
 
 **GDTC (Global Digital Trust Commons)** is the shared worldwide open-source technology and prospective community-governance framework. **ADTC (African Digital Trust Commons)** is its Africa-focused pilot and community co-design programme, coordinated initially from Mauritius. ADTC evaluates how GDTC tools can serve African civil-society organisations; it is not a separate corporate organisation, independent security certification or forked source code.
