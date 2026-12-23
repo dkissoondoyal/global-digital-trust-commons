@@ -13,3 +13,7 @@ Use the candidate HTML locally with fictional data only. Test desktop Chrome, Sa
 ## Remaining release gates
 
 Verify public demonstration URL before documenting it; do not expose private pilot. Complete browser acceptance, review any defects, obtain maintainer release approval. Independent review PDF publication requires author consent. No desktop execution or download authorization is implied.
+
+## Maintainer decision — 24 December 2026
+
+Comprehensive real-browser, mobile and accessibility acceptance is deferred to a future enhancement milestone with maintainer agreement. These checks remain unexecuted, not passed or waived. Consolidate v0.1.1 as an automated-regression-qualified development checkpoint. Public demonstration URL verification remains outstanding. Keep the draft pull request unmerged and production deployment on HOLD pending separate release authorization. Existing desktop security gates and reviewer publication consent requirements are unchanged.
