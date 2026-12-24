@@ -54,6 +54,7 @@ function loadDemo() {
     getElementById: id => elems.get(id) ?? null,
     querySelectorAll: selector => ({
       '[data-scope]': scopes,
+      '.inputs select,.inputs input[type=checkbox]': [...['spf','dkim','dmarc','recovery'].map(id=>elems.get(id)),...scopes],
       '[data-en][data-fr]': headings,
       'select option': options
     }[selector] ?? []),
@@ -72,7 +73,7 @@ function loadDemo() {
 
 test('default fictional case produces six observations and never reports a verified scan', () => {
   const t=loadDemo();
-  assert.equal(t.elems.get('total').textContent, '6');
+  assert.equal(t.elems.get('total').textContent, '6 observations');
   assert.equal(t.elems.get('findings').children.length, 6);
   assert.equal(t.document.documentElement.lang, 'en');
   assert.match(t.elems.get('hero').textContent, /Digital trust/);
@@ -82,7 +83,7 @@ test('French interface preserves assessment count', () => {
   const t=loadDemo();
   t.elems.get('langBtn').click();
   assert.equal(t.document.documentElement.lang, 'fr');
-  assert.equal(t.elems.get('total').textContent, '6');
+  assert.equal(t.elems.get('total').textContent, '6 observations');
   assert.match(t.elems.get('hero').textContent, /confiance numérique/);
   assert.equal(t.elems.get('langBtn').textContent, 'EN');
 });
@@ -90,8 +91,8 @@ test('French interface preserves assessment count', () => {
 test('extra fictional missing control changes finding count', () => {
   const t=loadDemo();
   t.elems.get('spf').value='missing';
-  t.elems.get('assess').click();
-  assert.equal(t.elems.get('total').textContent, '7');
+  t.elems.get('spf').listeners.change();
+  assert.equal(t.elems.get('total').textContent, '7 observations');
 });
 
 test('all present and no selected permission/control produces zero observations, not a security certificate', () => {
@@ -100,18 +101,18 @@ test('all present and no selected permission/control produces zero observations,
   for (const id of ['spf','dkim','dmarc']) t.elems.get(id).value='present';
   t.elems.get('recovery').checked=false;
   t.elems.get('assess').click();
-  assert.equal(t.elems.get('total').textContent, '0');
+  assert.equal(t.elems.get('total').textContent, '0 observations');
   assert.match(t.elems.get('findings').children[0].textContent, /not a verification/i);
 });
 
-test('reset restores the English six-observation sample', () => {
+test('reset preserves French and restores the six-observation sample', () => {
   const t=loadDemo();
   t.elems.get('langBtn').click();
   t.scopes.forEach(s => {s.checked=false;});
   t.elems.get('spf').value='missing';
   t.elems.get('reset').click();
-  assert.equal(t.document.documentElement.lang,'en');
-  assert.equal(t.elems.get('total').textContent,'6');
+  assert.equal(t.document.documentElement.lang,'fr');
+  assert.equal(t.elems.get('total').textContent,'6 observations');
   assert.equal(t.elems.get('spf').value,'present');
 });
 
@@ -124,4 +125,16 @@ test('JSON export preserves synthetic-data and no-network limitation flags', asy
   assert.equal(report.synthetic_data_only,true);
   assert.equal(report.network_checks,false);
   assert.match(report.organization,/synthetic data/);
+});
+
+test('French severity labels and timestamped export retain canonical severity codes', async()=>{
+ const t=loadDemo(); t.elems.get('langBtn').click();
+ assert.equal(t.elems.get('findings').children[0].children[0].textContent,'Élevé');
+ t.elems.get('download').click(); const r=JSON.parse(await t.getDownload().text());
+ assert.equal(r.locale,'fr'); assert.ok(Number.isFinite(Date.parse(r.generated_at)));
+ assert.equal(r.findings[0].severity,'high'); assert.equal(r.findings[0].severity_label,'Élevé');
+});
+test('organisation input refreshes report without generate',()=>{
+ const t=loadDemo(); t.elems.get('org').value='Fictional <script>'; t.elems.get('org').listeners.input();
+ assert.equal(t.elems.get('orgName').textContent,'Fictional <script>');
 });
