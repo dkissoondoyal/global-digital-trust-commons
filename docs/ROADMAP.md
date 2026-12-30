@@ -34,6 +34,21 @@ These tasks are **staged pilot preparation**, not a claim that GDTC has complete
 
 See [December progress](PROGRESS_2026-12.md) and [proposed research agenda](RESEARCH_AGENDA_2027_2028.md). Public source remains v0.1.0.
 
+## Checkpoint: 30 December 2026
+
+See [current product status](PRODUCT_STATUS_2026-12-30.md) for the evidence boundaries. This is a documentation checkpoint, not a software release.
+
+- [x] Public Email Guardian Marketplace listing observed; separate from public v0.1.0 source.
+- [x] Controlled macOS pilot signing/notarization and limited acceptance reported by maintainer.
+- [x] Windows pairing, native approval, revocation, bounded evidence and private packaging QA reported by maintainer; release HOLD.
+- [x] Draft bilingual public trust charter prepared for discussion; not adopted.
+- [ ] Verify exact Email Guardian deployment/source identity and product-specific privacy and accessibility evidence.
+- [ ] Reconcile independent security review and external clean-machine evidence for each desktop candidate.
+- [ ] Resolve Windows publisher verification, supported runtime/redistribution, final signed installer and certification; do not release merely because private QA passed.
+- [ ] Review source release scope, licensing notices and reproducibility before distributing any companion package.
+- [ ] Verify public synthetic demo URL and review the separate draft source changes before merge.
+- [ ] Seek formal governance adoption, consent-based evaluations and sustainable operating resources.
+
 ## ADTC and GDTC programme roles
 
 - **GDTC:** global commons, shared software, common security and governance framework.
