@@ -1,0 +1,32 @@
+name: GDTC GH04.2 browser and accessibility matrix
+on:
+  pull_request:
+    paths:
+      - 'prototype/remediation/**'
+      - 'tests/test_browser_matrix.mjs'
+      - '.github/workflows/gdtc-v02-browser-matrix.yml'
+permissions:
+  contents: read
+jobs:
+  browser-matrix:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, firefox, webkit]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install pinned test-only packages and browser
+        run: |
+          npm install --ignore-scripts --no-save --no-package-lock playwright@1.56.1 axe-core@4.10.3
+          npx --no-install playwright install --with-deps "${{ matrix.browser }}"
+      - name: Execute local-only browser tests
+        env:
+          GDTC_BROWSER: "${{ matrix.browser }}"
+        run: node --test tests/test_browser_matrix.mjs
