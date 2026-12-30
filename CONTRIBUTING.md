@@ -15,3 +15,7 @@ Thank you for helping build a public-interest, local-first digital trust commons
 **Code of conduct:** Follow [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). Contributor submissions are assumed to be offered under the repository's GPL-2.0-or-later license unless otherwise agreed in advance.
 
 Do not submit passwords, personal names, protected documents, actual mailbox contents, partner correspondence, real domain configurations, or private pilot notes.
+
+## Product and evidence boundaries
+
+Use fictional examples for this repository. The separate [product status checkpoint](docs/PRODUCT_STATUS_2026-12-30.md) identifies other products; do not post real email content, private companion logs or volunteer information here. For translation, accessibility and governance feedback, see the [proposed bilingual trust charter](docs/PUBLIC_TRUST_CHARTER_EN-FR.md). For sensitive security concerns follow [SECURITY.md](SECURITY.md); never open a public issue containing exploit details or secrets. No contribution or volunteer registration grants desktop access or release authority.

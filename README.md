@@ -2,7 +2,7 @@
 
 **Open-source, community-oriented digital-security learning and self-assessment tools for small civil-society organisations worldwide.**
 
-**Current release: v0.1.0 — experimental synthetic-data demonstration (October 2026).**
+**Public repository source release: v0.1.0 — experimental synthetic-data demonstration (October 2026).**
 
 The initiative originates in Mauritius. Its first working demonstration is the **African Digital Trust Commons (ADTC)**, a bilingual English/French browser-only pilot. The global project identity is **GDTC**; the v0.1 application retains its original ADTC branding to preserve the provenance of the deployed prototype.
 
@@ -20,25 +20,33 @@ Read the [ADTC Africa pilot charter and participation guide](docs/ADTC_AFRICA_PI
 
 The 7 December maintainer campaign review reported nine approved external volunteers and two external feedback submissions, excluding internal feedback. These are early engagement indicators, not proof of NGO adoption or security impact. Individual registration requires email verification within 48 hours, manual approval and separate password setup. Browser-only fictional-data testing is sufficient; desktop QA remains separately authorised.
 
-See the [December progress report](docs/PROGRESS_2026-12.md) and [proposed 2027–2028 research agenda](docs/RESEARCH_AGENDA_2027_2028.md). The objective is to serve beneficiary NGOs without licensing or subscription fees, subject to sustainable resources.
+See the [historical 7 December progress report](docs/PROGRESS_2026-12.md) and [proposed 2027–2028 research agenda](docs/RESEARCH_AGENDA_2027_2028.md). The objective is to serve beneficiary NGOs without licensing or subscription fees, subject to sustainable resources.
 
-## December 2026 Email Guardian development checkpoint
+## Product portfolio — 30 December 2026
 
-The separate GDTC Email Guardian development candidate (v0.4.0 DEV.7) has documented maintainer-led mobile regression checks in Gmail on iPhone and Android, including English/French comparisons and preliminary header/subject alerts alongside user-initiated full analysis.
+GDTC's purpose is to make digital-security guidance accessible to individuals and civil society, especially organisations with limited resources. We aim to protect user agency through informed consent, minimal data collection, understandable evidence and bilingual access.
 
-The 13 December screenshot review illustrates why preliminary checks complement rather than replace full analysis: a fictional urgent payment request appearing only in the message body was flagged by full analysis but not by the preliminary checks. The findings are indicators for human review, not proof of fraud or sender identity.
+| Component | Status | Boundary |
+| --- | --- | --- |
+| ADTC browser demonstration | Public v0.1.0 source | Fictional data only; no live assessment |
+| GDTC Email Guardian | Public Google Workspace Marketplace listing | On-demand Gmail guidance in EN/FR; separate application, not the v0.1.0 source |
+| GDTC macOS Companion | Controlled private pilot; maintainer-reported signed and notarized arm64 candidate | Separate approval for desktop evaluation; not a public download |
+| GDTC Windows Companion | Private QA; release on HOLD | No public package or general distribution; signing, runtime, licensing and certification gates remain |
+| Governance and assurance | Proposed public trust charter | Not yet formally adopted |
 
-See the [mobile regression evidence and follow-up checks](docs/EMAIL_GUARDIAN_DEV7_MOBILE_REGRESSION.md). Further accessibility testing, conflicting authentication evidence checks, independent security and privacy review, and applicable platform approval remain important validation steps. This development candidate is not the public v0.1.0 source release and no production readiness or independent validation is claimed.
+[Current product status and evidence limits](docs/PRODUCT_STATUS_2026-12-30.md) · [Proposed bilingual public trust charter](docs/PUBLIC_TRUST_CHARTER_EN-FR.md)
 
-## November 2026 internal pilot checkpoint
+### Email Guardian
 
-**Public source release remains v0.1.0 (synthetic-only).** Separately, an invitation-controlled IGF Mauritius GDTC pilot has developed an optional browser-side Nmap XML evidence reader and local Windows/macOS desktop companions. These **private internal QA builds are not the same as the source published in this repository**, and must not be represented as a publicly released open-source v0.4.3 package until version-matched source and build instructions are published.
+The maintainer announced the launch on 10 December 2026. The [official Google Workspace Marketplace listing](https://workspace.google.com/marketplace/app/gdtc_email_guardian/618069521629) was checked on 30 December 2026: it identifies IGF Mauritius as developer and lists the Gmail add-on as free. It provides user-initiated guidance on email warning signs and reported SPF, DKIM and DMARC results. It neither guarantees email safety nor independently verifies authentication results.
 
-The maintainer reports successful internal functional tests on both Windows and macOS: app launch, pairing to the approved portal, an explicitly authorised localhost scan of six fixed TCP ports, browser analysis and local JSON/PDF export. On Mac, the app's Developer ID signature, stapled notarization and Gatekeeper acceptance were verified. The Windows test build remains unsigned. An additional Mac export test confirmed redaction of host/IP data when the optional inclusion setting was off.
+The [December development regression record](docs/EMAIL_GUARDIAN_DEV7_MOBILE_REGRESSION.md) remains a historical candidate checkpoint, not the exact deployed version. The Marketplace listing provides product-specific permissions, privacy and support information. The public v0.1.0 source below is a different application.
 
-**Not yet complete:** independent security review, clean-machine external replication, Windows publisher signing, distribution readiness and version-matched public companion source. No unsupported claims of certification, external NGO adoption or Mozilla/ICANN endorsement are made.
+### Desktop companions
 
-See [November 2026 internal acceptance checkpoint](docs/INTERNAL_ACCEPTANCE_2026-11-10.md), the [roadmap](docs/ROADMAP.md), [security policy](SECURITY.md) and [threat model](docs/THREAT_MODEL.md). Pilot accounts, downloads, consent details and raw scan evidence are not part of this public source repository.
+The [November internal acceptance checkpoint](docs/INTERNAL_ACCEPTANCE_2026-11-10.md) records earlier maintainer-led functional QA. Later controlled QA reports include signed/notarized macOS preparation, and Windows pairing, separately approved localhost diagnostics, revocation, cleanup, aggregate evidence and packaging checks. The Windows private packaging experiment does not establish public trust, supported runtime compatibility or Store certification.
+
+Private desktop packages and version-matched source are not distributed here. No release or expanded access is authorized by this documentation. Independent security review, relevant accessibility and clean-machine testing, version-matched source/build and licensing review remain important gates.
 
 ## Try the demonstration
 
@@ -95,7 +103,9 @@ Review [CONTRIBUTING.md](CONTRIBUTING.md), [GOVERNANCE.md](GOVERNANCE.md), and [
 
 ## License and provenance
 
-The source is released under **GNU General Public License, version 2 or (at your option) any later version** (`GPL-2.0-or-later`); see [LICENSE](LICENSE). The v0.1 WordPress plugin already declared this license. Third-party product or platform names appearing in synthetic examples are descriptive only and do not imply endorsement.
+The v0.1.0 source in this repository is released under **GNU General Public License, version 2 or (at your option) any later version** (`GPL-2.0-or-later`); see [LICENSE](LICENSE). The v0.1 WordPress plugin already declared this license. Third-party product or platform names appearing in synthetic examples are descriptive only and do not imply endorsement.
+
+The original `SOURCE_MANIFEST.json` records the October 2026 source snapshot; it is preserved as historical provenance, not a checksum list for the later documentation or other products.
 
 The October 2026 v0.1 demonstration was developed and verified locally using synthetic test data and later tested by the project organiser via the private, bilingual WordPress pilot. Tests in this repository are reproducible programmatic checks; they are **not** an independent security audit, external validation or proof of any real-world security improvement.
 

@@ -2,15 +2,17 @@
 
 GDTC/ADTC v0.1 is a **synthetic-data demonstration**, not an independently audited security product. No live scans or integrations are implemented. Do not use it for actual risk decisions, compliance attestations, live organisational security evaluations, or processing secrets.
 
-## November 2026 private pilot expansion — important boundary
+## Product boundaries — 30 December 2026
 
-The statement above that no live scans are implemented applies **only to public v0.1 source/demo**, not to the separately deployed invitation-controlled IGF Mauritius GDTC development pilot. That newer pilot includes a local desktop companion capable of an expressly authorised, fixed-port Nmap scan of the participant's own localhost. Its current private Windows/Mac builds and full version-matched source are **not released through this repository**.
+Public v0.1.0 source remains synthetic-only. The [product status checkpoint](docs/PRODUCT_STATUS_2026-12-30.md) distinguishes the separate Gmail add-on and controlled desktop QA from this repository's software.
 
-The maintainer has reported internal functional success on Windows and Mac and verified Apple code-signing/notarization on the Mac test app. This is **not an independent security audit, certification or guarantee**. Windows remains an unsigned internal QA executable. General download access must not be opened based on functional QA alone. Individual registration requests are accepted for browser-only fictional-data evaluation; email verification within 48 hours, manual administrator approval and separate password setup precede access. Desktop QA requires separate authorisation.
+- **Email Guardian:** The Google Workspace Marketplace listing is publicly accessible. Review its product-specific permissions and privacy/support information. Guidance on selected email indicators is not an independent security verdict.
+- **macOS:** Maintainer-reported signed/notarized arm64 private QA candidate; not a public distribution or independently audited release.
+- **Windows:** Maintainer-reported private QA and packaging observations; release remains on HOLD. A private test signature is not publicly trusted publisher signing. Runtime compatibility, redistribution, publisher verification and final certification remain open.
 
 Pilot safety expectations:
 - External volunteer evaluation is browser-only with fictional data; no active scanning. Separately authorised internal QA is limited to the approved localhost scope; no third-party, public-IP, organisational or production scanning.
-- Active scanning requires informed browser consent, pairing and separate native confirmation for every scan.
+- Any separately authorised internal diagnostic requires pairing and explicit native confirmation for each run; browser pairing alone must not trigger a scan. Sharing aggregate evidence requires a separate decision.
 - Never advise testers to disable operating-system security protections to run unsigned applications.
 - Keep private credentials, pairing codes, raw Nmap XML, personal IP addresses, volunteer contact information and unredacted reports out of public issues/commits.
 - A public copy of a downloaded file or signature is **not** proof of security; independently verify access controls and software supply chain.
@@ -35,4 +37,4 @@ The app runs inline JavaScript and uses a CSP permitting inline scripts inside t
 
 ## Supported versions
 
-Only version `0.1.0` exists at initial publication; no supported production version is offered. Issues affecting v0.1 may be fixed in subsequent experimental releases.
+This repository's public source release remains `0.1.0`; no supported production version of this demo is offered. Separate products are not covered by this source-release label. Issues affecting v0.1 may be fixed in subsequent experimental releases.
