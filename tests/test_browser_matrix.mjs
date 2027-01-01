@@ -65,6 +65,16 @@ test(engine+': knowledge EN/FR, keyboard, reflow, automated accessibility',async
        assert.equal(await page.locator('#output ol li').count(),3);
        assert.equal(await page.locator('#output a').count(),id==='dmarc'?3:1);
        assert.match(await page.getByRole('status').innerText(),lang==='fr'?/Conseils affichés/:/Guidance displayed/);
+       // GH04.5: French safety guidance must retain the English safeguards.
+       if(lang==='fr'&&id==='hsts'){
+         const actions=await page.locator('#output ol').innerText();
+         assert.match(actions,/sous-domaines.*retour arrière/);
+         assert.match(actions,/navigation et les redirections/);
+       }
+       if(lang==='fr'&&id==='dmarc'){
+         assert.match(await page.locator('#output ol').innerText(),/uniquement après avoir validé les flux de courriels légitimes/);
+         assert.match(await page.locator('#output article').innerText(),/rapports agrégés \(RFC 9990\) au fil du temps/);
+       }
        await assertLayout(page,'knowledge '+lang+' '+id);
        await audit(page,'knowledge '+lang+' '+id);
      }
@@ -91,6 +101,10 @@ test(engine+': evidence EN/FR, local sample/import/rejection, reflow, automated 
      await page.locator('#language').selectOption(lang);
      assert.equal(await page.locator('html').getAttribute('lang'),lang);
      assert.equal(await page.getByRole('region',{name:lang==='en'?'Local evidence and guided remediation':'Preuves locales et remédiation guidée'}).count(),1);
+     if(lang==='fr'){
+       assert.match(await page.locator('#instructions').innerText(),/évaluation hors ligne des en-têtes HTTP/);
+       assert.match(await page.locator('#instructions').innerText(),/session du navigateur/);
+     }
      await page.locator('#sample').click();
      assert.equal(await page.locator('#results article').count(),3);
      assert.match(await page.getByRole('status').innerText(),lang==='fr'?/Exemple fictif/:/Fictional sample/);
